@@ -1,0 +1,8 @@
+{
+  "name": "Noah Shop — Discord Join Service",
+  "description": "Precision Discord server join packages, online member presence, and server boost fulfillment with paced delivery and 30-day retention coverage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
